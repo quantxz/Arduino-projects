@@ -1,0 +1,1 @@
+Basicamente, o .ino é um codigo basico que faz os butões enviarem um sinal "Botao N pressionado!", eo b.py serve para fazer cada botão abrir um programa diferente.
